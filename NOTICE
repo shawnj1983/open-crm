@@ -1,0 +1,12 @@
+Alfred CRM
+An Alfred Automations Hub product.
+Contact: alfredautomationhub.me@proton.me
+
+This software is a fork of OpenCRM
+(https://github.com/every-app/open-crm), Copyright (c) 2026 Every App, Inc.,
+under the MIT License.
+
+The upstream copyright notice and the MIT License terms are preserved
+unchanged in the LICENSE file. That notice also records the portions derived
+from Comp AI CRM (https://github.com/trycompai/crm) and from OpenSEO
+(https://github.com/every-app/open-seo).
