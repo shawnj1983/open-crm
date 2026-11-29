@@ -1,6 +1,7 @@
 {
-	"name": "OpenCRM",
-	"short_name": "OpenCRM",
+	"name": "Alfred CRM",
+	"short_name": "Alfred CRM",
+	"description": "Alfred CRM, an Alfred Automations Hub product. Companies, contacts and deals, with mail, meetings and website visits filed on them.",
 	"icons": [
 		{
 			"src": "/web-app-manifest-192x192.png",

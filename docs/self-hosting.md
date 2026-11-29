@@ -1,6 +1,6 @@
-# Self-hosting OpenCRM
+# Self-hosting Alfred CRM
 
-OpenCRM runs behind an Every App gateway, in your own Cloudflare account. This page covers installing it on your gateway, its settings, local runs, operations, upgrades and troubleshooting.
+Alfred CRM runs behind an Every App gateway, in your own Cloudflare account. This page covers installing it on your gateway, its settings, local runs, operations, upgrades and troubleshooting.
 
 ## What you need
 

@@ -1,6 +1,6 @@
 # Agent guidance
 
-Open CRM is the open-source CRM from [trycompai/crm](https://github.com/trycompai/crm), ported onto the Every App gateway and OpenSEO's stack: TanStack Start on Cloudflare Workers and Drizzle on D1. When in doubt, do it the way OpenSEO does.
+Alfred CRM is an Alfred Automations Hub product: this fork of [OpenCRM](https://github.com/every-app/open-crm) (MIT), the open-source CRM from [trycompai/crm](https://github.com/trycompai/crm), ported onto the Every App gateway and OpenSEO's stack: TanStack Start on Cloudflare Workers and Drizzle on D1. When in doubt, do it the way OpenSEO does. The upstream copyright notice stays in LICENSE.
 
 ## Engineering principles
 

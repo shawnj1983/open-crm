@@ -1,6 +1,6 @@
-# Developing OpenCRM
+# Developing Alfred CRM
 
-OpenCRM runs on an [Every App](https://everyapp.com) gateway. The gateway signs people in, decides who may open the CRM, serves the CRM's tools to AI clients on its one MCP connector, and holds the Google and Microsoft OAuth clients for mail and calendar capture. The CRM has a few settings of its own, all optional until a feature needs them; `pnpm everyapp secret list` in this directory shows each one and whether it is set, and the [Settings table](maintainers/every-app.md#settings) says what each unlocks and the command that sets it.
+Alfred CRM runs on an [Every App](https://everyapp.com) gateway. The gateway signs people in, decides who may open the CRM, serves the CRM's tools to AI clients on its one MCP connector, and holds the Google and Microsoft OAuth clients for mail and calendar capture. The CRM has a few settings of its own, all optional until a feature needs them; `pnpm everyapp secret list` in this directory shows each one and whether it is set, and the [Settings table](maintainers/every-app.md#settings) says what each unlocks and the command that sets it.
 
 It is ported from [Comp AI's CRM](https://github.com/trycompai/crm) (v1.15.3, commit `6d4793d`) onto Cloudflare Workers.
 

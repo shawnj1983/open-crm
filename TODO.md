@@ -1,6 +1,6 @@
 # TODO
 
-What is left open for OpenCRM, by the pass that found it; each bullet says what, why, and (in parentheses) whose it is when it isn't this app's.
+What is left open for Alfred CRM, by the pass that found it; each bullet says what, why, and (in parentheses) whose it is when it isn't this app's.
 
 ## Lists and deals opt-in (2026-10-31)
 
