@@ -4,7 +4,7 @@
 >
 > An Alfred Automations Hub product. Connect Gmail or Outlook and your conversations and meetings land on the right companies and contacts.
 
-Contact: [alfredaihub@proton.me](mailto:alfredaihub@proton.me)
+Contact: [alfredautomationhub.me@proton.me](mailto:alfredautomationhub.me@proton.me)
 
 ## Features
 
