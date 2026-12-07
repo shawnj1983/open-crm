@@ -30,6 +30,19 @@ export const Route = createRootRoute({
         title: PRODUCT_NAME,
       },
       {
+        name: "description",
+        content:
+          "Alfred CRM, an Alfred Automations Hub product. Companies, contacts and deals, with mail, meetings and website visits filed on them.",
+      },
+      {
+        name: "application-name",
+        content: PRODUCT_NAME,
+      },
+      {
+        name: "apple-mobile-web-app-title",
+        content: PRODUCT_NAME,
+      },
+      {
         charSet: "utf-8",
       },
       {

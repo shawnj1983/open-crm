@@ -1,5 +1,5 @@
 /**
- * OpenCRM on an Every App gateway. The gateway signs people in and decides
+ * Alfred CRM on an Every App gateway. The gateway signs people in and decides
  * who may open the CRM, serves its tools on the gateway's one MCP connector,
  * and holds each member's Google and Microsoft connections for mail capture
  * and the enrichment providers' keys, so a deploy needs no settings of its own. Everything it can be given is an
@@ -12,7 +12,7 @@
  */
 export default {
   id: "crm",
-  name: "OpenCRM",
+  name: "Alfred CRM",
   description:
     "Companies, contacts and deals, with mail, meetings and website visits filed on them.",
   icon: "/everyapp-icon.svg",
